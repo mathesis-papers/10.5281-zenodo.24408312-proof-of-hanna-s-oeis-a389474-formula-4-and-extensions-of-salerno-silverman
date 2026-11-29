@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hanna-composition-congruences",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/hanna-composition-congruences",
-  "site_url": "https://papers.trureturing.org/hanna-composition-congruences/",
   "doi": "10.5281/zenodo.24408313",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hanna-composition-congruences",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hanna-composition-congruences/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "hanna-composition-congruences"
 }
