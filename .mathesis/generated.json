@@ -24,9 +24,9 @@
   "sha256": {
     "CHANGELOG.md": "fa6df50ecb7b05cc10134b69826e4ff5c17d2c465d2e79c7cd1bc4256019c266",
     "CITATION.cff": "b1c35dce3ea4b1eef4273d870669ec9e2ce4e6a17b18db12649e1a7dac6c51a1",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "ed18d65768599346ad6a6da19e3bb5d4f97a236ba112f1825b7170052ecaeabb",
+    "README.md": "14a3f78765b577e77e8917a5351fc1e7d587e62fa374cd4b9ba72e1bb25fe102",
     "formalization/nodes.json": "f908c361450164cf15e7e598712c7b520eb4150218f17f31518def9aac4cb6c3",
     "manuscript/hanna-composition-congruences-v2/A273095-first30.tsv": "fded3f44e6344715c0b443725b02e9107f0a5e76ba3183a7ca69e2b6109b06e7",
     "manuscript/hanna-composition-congruences-v2/A273320-first30.tsv": "72017594f5462d98043429543bd9286146026a63992ba4392caf161c3c5c80b7",
@@ -42,5 +42,5 @@
     "paper.pdf": "b1cc64e85940df9b3b841b06898808a16001cb972f4a73cbc66eaedd2cf6f252",
     "source.archive": "f98fd13966810119bbaf1e8468dedd452cc8552ce5494ca12dbb782eb8d9a766"
   },
-  "snapshot_identity": "273f87cf2414d36dcc8d9e1ed0de90061c04b306379f11e938607798e619720b"
+  "snapshot_identity": "180b14386933584af18a4af20982814a0c018d0f28931085d04e6e99c4073a46"
 }
